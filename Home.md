@@ -1,0 +1,15 @@
+Welcome to the PhotonIMSDK-iOS wiki!
+
+实现httpdns 需要添加观察者
+ 
+[self.imjClient setIMHttpDnsConfig:self];
+
+并实现回调函数
+
+- (NSString *)ipFromHttpdns:(NSString *)domain
+{
+    NSString *str = [_client getIPbyHost:domain];
+    return str;
+}
+
+im本身有自己的防域名劫持逻辑,httpdns是否实现看具体需求
