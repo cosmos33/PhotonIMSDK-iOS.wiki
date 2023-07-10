@@ -1,4 +1,4 @@
-Welcome to the PhotonIMSDK-iOS wiki!
+2.2.14.6 版本去掉了referee的请求,保留原有的ip跳转逻辑,如果所有的ip都出现异常,可以通过外部httpdns实现保护
 
 实现httpdns 需要添加观察者
  
